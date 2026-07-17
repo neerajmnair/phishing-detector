@@ -10,8 +10,11 @@ from nltk.corpus import stopwords
 model = joblib.load("./models/model.pkl")
 tfidf = joblib.load("./models/tfidf.pkl")
 
-stop_words = set(stopwords.words("english"))
-
+try:
+    stop_words = set(stopwords.words("english"))
+except LookupError:
+    nltk.download("stopwords")
+    stop_words = set(stopwords.words("english"))
 # Text Preprocessing
 
 def clean_text(text):
