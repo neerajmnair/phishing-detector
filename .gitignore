@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Anaconda
+anaconda_projects/
+
+# Temporary
+.virtual_documents/
