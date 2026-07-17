@@ -2,6 +2,7 @@ import streamlit as st
 import joblib
 import re
 import numpy as np
+import nltk
 from scipy.sparse import hstack
 from nltk.corpus import stopwords
 
